@@ -1,0 +1,18 @@
+p {
+  font-family: Montserrat;
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.header {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.description {
+  margin-top: 10px;
+}
+
+.delivery {
+  text-decoration: underline;
+}

@@ -1,0 +1,22 @@
+p {
+  font-family: Arial;
+}
+.writer {
+  font-weight: bold;
+}
+
+.description {
+  width: 500px;
+}
+
+.gray {
+  color: gray;
+}
+
+.person {
+  color: rgb(29, 155, 240);
+}
+
+.person:hover {
+  cursor: pointer;
+}

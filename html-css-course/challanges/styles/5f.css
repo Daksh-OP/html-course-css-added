@@ -1,0 +1,26 @@
+p {
+  font-family: Arial;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.usd {
+  font-size: 8px;
+  color: gray;
+}
+
+.percentage {
+  color: rgb(129, 201, 149);
+  font-size: 8px;
+}
+
+.negative {
+  color: red;
+  font-size: 8px;
+}
+
+.after-hours {
+  color: gray;
+  font-size: 8px;
+  
+}
